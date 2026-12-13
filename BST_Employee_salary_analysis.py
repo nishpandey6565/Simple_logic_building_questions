@@ -11,14 +11,12 @@ into a Binary Search Tree (BST) and perform the required operations:
 6. Calculate the average salary after deletion.
 """
 
-
 # Node class representing a node in the Binary Search Tree
 class BSTNode:
     def __init__(self, salary):
         self.salary = salary      # Key stored in the node
         self.left = None          # Left child (salaries < self.salary)
         self.right = None         # Right child (salaries > self.salary)
-
 
 # Insert a salary into the BST recursively
 def insert(root, salary):
@@ -31,7 +29,6 @@ def insert(root, salary):
     # Duplicate salaries are ignored to keep BST keys unique
     return root
 
-
 # Inorder traversal (Left -> Root -> Right) returns salaries in ascending order
 def inorder(root, result):
     if root is not None:
@@ -39,7 +36,6 @@ def inorder(root, result):
         result.append(root.salary)
         inorder(root.right, result)
     return result
-
 
 # Find the minimum salary node (leftmost node in the BST)
 def find_min(root):
@@ -49,7 +45,6 @@ def find_min(root):
         root = root.left
     return root
 
-
 # Find the maximum salary node (rightmost node in the BST)
 def find_max(root):
     if root is None:              # Boundary case: empty tree
@@ -57,7 +52,6 @@ def find_max(root):
     while root.right is not None:
         root = root.right
     return root
-
 
 # Iterative search for a salary in the BST (O(h) time, where h is tree height)
 def search(root, target):
@@ -79,7 +73,6 @@ def count_in_range(root, low, high):
         return count_in_range(root.left, low, high)
     # Current node is within [low, high]; count it and check both subtrees
     return 1 + count_in_range(root.left, low, high) + count_in_range(root.right, low, high)
-
 
 # Delete a salary node from the BST
 def delete(root, salary):
