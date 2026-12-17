@@ -1,4 +1,4 @@
-# Question 1: Find the second-largest unique element
+
 # Problem: Given a NumPy array, find the second-largest distinct number without sorting the original array.
 
 # Input:
