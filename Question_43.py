@@ -11,5 +11,5 @@ else:
         if num % i == 0:
             print("Not a prime number")
             break
-
-    print("A prime number")
+    else:
+        print("A prime number")
